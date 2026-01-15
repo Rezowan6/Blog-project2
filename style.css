@@ -144,7 +144,7 @@ body {
 }
 
 .secondStructure h2 {
-  font-size: 3rem;
+  font-size: 2rem;
   margin: 1rem 0;
 }
 
@@ -161,6 +161,11 @@ body {
   background: #d1cfcc;
   padding: 3rem;
   text-align: center;
+}
+#ready .btn{
+    display: flex;
+    justify-content: center;
+    padding: 1.6rem 0;
 }
 
 #ready h1 {
