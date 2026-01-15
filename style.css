@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* ---------- Navbar ---------- */
+#navBar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.navList {
+  display: flex;
+  gap: 2rem;
+}
+
+.navList li {
+  list-style: none;
+}
+
+.navList a {
+  text-decoration: none;
+  font-size: 1.3rem;
+  color: #000;
+}
+
+/* ---------- Buttons ---------- */
+.btn button {
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  background: green;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  transition: .4s;
+}
+
+.btn button:hover {
+  background: blue;
+}
+
+#outlineBtn button {
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ---------- Hero ---------- */
+#homeSection {
+  height: 80vh;
+  background: url("./Images/hero-bg.png") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+#homeSection h1 {
+  font-size: 4.5rem;
+  color: #fff;
+}
+
+#homeSection h1 span {
+  color: green;
+}
+
+#homeSection p {
+  font-size: 1.3rem;
+  color: #fff;
+  line-height: 2rem;
+}
+
+.early {
+  background: #fff;
+  color: green;
+  padding: .6rem 1rem;
+  border-radius: 16px;
+}
+
+.allBtn {
+  display: flex;
+  gap: 3rem;
+}
+
+/* ---------- Structure ---------- */
+#structure {
+  max-width: 85%;
+  margin: auto;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.card {
+  width: 25%;
+  padding: 3rem 1rem;
+  background: #fefcfc;
+  border-radius: 8px;
+  box-shadow: 1px 1px 5px #888;
+}
+
+.card img {
+  background: red;
+  padding: .8rem;
+  border-radius: 50%;
+}
+
+.card h2 {
+  margin: 1.5rem 0;
+}
+
+/* ---------- Second Section ---------- */
+#second {
+  max-width: 85%;
+  margin: 8rem auto;
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.secondStructure h4 {
+  color: green;
+  text-transform: uppercase;
+}
+
+.secondStructure h2 {
+  font-size: 3rem;
+  margin: 1rem 0;
+}
+
+.allList li {
+  list-style: none;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+/* ---------- Ready ---------- */
+#ready {
+  max-width: 85%;
+  margin: auto;
+  background: #d1cfcc;
+  padding: 3rem;
+  text-align: center;
+}
+
+#ready h1 {
+  font-size: 3rem;
+}
+
+/* ---------- Footer ---------- */
+#footer {
+  background: #132238;
+  color: #fff;
+  padding: 4rem 0;
+}
+
+.firstDiv {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5rem;
+}
+
+.allIcons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.3rem;
+}
+
+.hr {
+  border: none;
+  border-top: 1px solid gray;
+  margin: 2rem 0;
+}
+
+.secondDiv {
+  text-align: center;
+}
